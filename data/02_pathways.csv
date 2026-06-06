@@ -1,0 +1,9 @@
+ID,Pathway,Type,T_C,TRL,C3_maturity,Recovery_midpoint,Source
+P1,Carbothermic reduction,pyrometallurgical,850,8,0.875,0.60,Commercial — Marsden & House 2006 Ch.6 ISBN 978-0-87335-240-6
+P2,Hydrogen reduction,pyrometallurgical,500,7,0.750,0.50,Pilot — Zou et al. 2021 DOI:10.1016/j.jhazmat.2021.126612
+P3,TDO aqueous reduction,aqueous-redox,70,4,0.375,0.40,Lab validated — Janzen 1978 DOI:10.1139/v78-279
+P4,UV/sulfite photoreduction,photochemical,25,3,0.250,0.45,Proof-of-concept — Buxton et al. 1988 DOI:10.1063/1.555805
+P5,UV/dithionite photoreduction,photochemical,25,3,0.250,0.40,Proof-of-concept — Mayhew 1978
+P6,UV/HCOOH photoreduction,photochemical,25,3,0.250,0.35,Proof-of-concept — Schwarz & Dodson 1989
+P7,Mechanochemical (Mg/Fe),mechanochemical,25,4,0.375,0.50,Lab validated — Baláž 2008 Ch.8 ISBN 978-3-540-74854-0
+P8,Vacuum sublimation,pyrometallurgical,300,8,0.875,0.60,Commercial — Marsden & House 2006 Ch.14

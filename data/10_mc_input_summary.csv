@@ -1,0 +1,9 @@
+Residue,Default_Rank,P_Rank_Default_pct,P_Rank_LE4_pct,Conclusion
+R1,1,100.0,100.0,100% stable at Rank 1
+R6,2,100.0,100.0,100% stable at Rank 2
+R4,3,100.0,100.0,100% stable at Rank 3
+R8,4,100.0,100.0,100% stable at Rank 4
+R5,5,54.1,0.0,54% stable at Rank 5
+R3,6,36.3,0.0,36% stable at Rank 6
+R7,7,41.5,0.0,42% stable at Rank 7
+R2,8,100.0,0.0,100% stable at Rank 8
