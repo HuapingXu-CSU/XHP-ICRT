@@ -140,7 +140,7 @@ def fig_boxplot_by_residue(df: pd.DataFrame, column: str):
     residue_types = sorted(df["Residue Type"].dropna().unique(),
                             key=lambda r: RESIDUE_MAP.get(r, "Z"))
     data = [df[df["Residue Type"] == r][column].dropna() for r in residue_types]
-    bp = ax.boxplot(data, labels=residue_types, patch_artist=True)
+    bp = ax.boxplot(data, tick_labels=residue_types, patch_artist=True)
     colors = plt.cm.Set2(np.linspace(0, 1, len(residue_types)))
     for patch, c in zip(bp["boxes"], colors):
         patch.set_facecolor(c); patch.set_alpha(0.7)
